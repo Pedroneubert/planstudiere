@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Plano Intensivo - Eletrotécnica Alemanha</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="energyCanvas"></canvas>
+
+<div class="app">
+
+<header>
+    <h1>⚡ Plano Intensivo - Eletrotécnica 🇩🇪 (3 Semanas)</h1>
+</header>
+
+<div class="progress-section">
+    <h3>Progresso Geral</h3>
+    <div class="progress-container">
+        <div id="global-progress-bar"></div>
+    </div>
+</div>
+
+<div class="filters">
+    <button onclick="filterTasks('all')">Todas</button>
+    <button onclick="filterTasks('completed')">Concluídas</button>
+    <button onclick="filterTasks('pending')">Pendentes</button>
+</div>
+
+<div id="weeks-container"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
